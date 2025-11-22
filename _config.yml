@@ -20,14 +20,14 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-gh
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: CollectionBuilder-GH 
+title: Opacarophile 
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: a template for creating simple digital exhibits
+tagline: The Soul Who Chases the Sunset: Finding Peace in the Fading Light.
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "CollectionBuilder-GH is a template for creating small digital collection exhibits on GitHub Pages designed for teaching digital library skills"
+description: "An opacarophile is a lover of sunsets and sunrises (specifically, the sunset). The term derives from the Latin word opacare, meaning "to shade" or "to darken," and the Greek root -phile, meaning "lover of." More than just casual observers, opacarophiles experience a profound sense of awe, tranquility, and emotional resonance during the spectacle of the sun fading below the horizon. They often seek out vantage points, plan their schedules, and pause their activities specifically to witness the changing colors, atmospheric drama, and the quiet, transitional beauty of twilight. For an opacarophile, the setting sun is a daily, indispensable ritual that connects them to nature's rhythm and provides a moment of reflective peace."
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
-author: CollectionBuilder
+author: Gleriza Merilos-Mercado
 
 ##########
 # COLLECTION SETTINGS
@@ -40,7 +40,7 @@ metadata: demo-metadata
 # Site/Organization Branding 
 #   Uncomment these and enter information for your organization (replacing the CDIL links and name below) if you'd like to brand your site with a logo
 #
-# organization-name: "Center for Digital Inquiry and Learning (CDIL)"
+# organization-name: "University of the Philippines Open University"
 # organization-link: https://cdil.lib.uidaho.edu/
 # organization-logo-banner: https://cdil.lib.uidaho.edu/storying-extinction/assets/img/cdil.png
 # organization-logo-nav: https://cdil.lib.uidaho.edu/assets/img/logo.png
